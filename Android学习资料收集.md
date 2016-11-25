@@ -1,4 +1,4 @@
-> 本人目前正在找工作, 具体工作经验以及个人经历请联系我[邮件](mailto:424346976@qq.com), 希望能得到大家推荐, 谢谢!
+> 本人目前正在找工作, 具体工作经验以及个人经历请联系我<邮件>(424346976@qq.com), 希望能得到大家推荐, 谢谢!
 
 # Android 学习资料收集                                                        
 
@@ -302,3 +302,5 @@
 - [Android 开发: 开始一个项目前, 做好哪些准备可以事半功倍?](https://www.zhihu.com/question/37433825)
 - [大家有哪些好的 Android 开发习惯?](https://www.zhihu.com/question/27227425)
 - [Android 开发有什么好的架构么?](https://www.zhihu.com/question/21406685)
+## Thanks
+[Freelander](https://github.com/Freelander/Android_Data)

@@ -1,4 +1,4 @@
-> 本人目前正在找工作, 具体工作经验以及个人经历请联系我<邮件>(424346976@qq.com), 希望能得到大家推荐, 谢谢!
+> 本人目前正在找工作, 具体工作经验以及个人经历请联系我:424346976@qq.com, 希望能得到大家推荐, 谢谢!
 
 # Android 学习资料收集                                                        
 
@@ -113,6 +113,7 @@
 [贝壳单词](https://github.com/drakeet/Seashell-app) | 开发者是许晓峰(Drakeet), 获得豌豆荚设计奖, 这个是初期版本, 新版没有开源, 但是在博主的博客当中将一些新版的内容都剥离出来写成了文章,可以去学习一下
 [Muzei Live Wallpaper](https://github.com/romannurik/muzei) | 开发者是 Ian Lake , 就职于 Google, 这款是定时更换桌面精美壁纸 App
 [四次元-新浪微博客户端](https://github.com/qii/weiciyuan) | 一个仿新浪微博客户端 App, 基本都含有新浪微博的功能, 开源团队写了一份 wiki 文档, 可以去学习一下该 App 是如何实现的
+[MVP快速开发框架](https://github.com/SuperMan42/MVP) | 一个mvp框架，学习如何快速搭建一个框架进行开发
 [知乎专栏](https://github.com/bxbxbai/ZhuanLan) | 开发者是白瓦力, 项目结构清晰, 代码分包合理, 很棒. 很适合新手去学习如何搭建一个 App 结构, 熟悉开发一个完整 App 的流程
 [eoe 客户端](https://github.com/eoecn/android-app) | eoe 社区Android客户端
 [oschina](http://git.oschina.net/oschina/android-app) | 开源中国社区 Android 客户端, 此开源的是 v1 版本, v2 版本将在 2015 年年中开源
@@ -301,6 +302,7 @@
 - [Android Studio有什么奇技淫巧?](https://www.zhihu.com/question/27482725)
 - [Android 开发: 开始一个项目前, 做好哪些准备可以事半功倍?](https://www.zhihu.com/question/37433825)
 - [大家有哪些好的 Android 开发习惯?](https://www.zhihu.com/question/27227425)
-- [Android 开发有什么好的架构么?](https://www.zhihu.com/question/21406685)
-## Thanks
+- [Android 开发有什么好的架构么?](https://www.zhihu.com/question/21406685)  
+
+## Thanks  
 [Freelander](https://github.com/Freelander/Android_Data)
